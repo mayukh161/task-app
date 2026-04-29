@@ -277,8 +277,6 @@ Current application settings are defined in `src/main/resources/application.yaml
 - JWT secret and expiration
 - JPA schema update behavior
 
-For production use, move secrets and credentials out of source control and into environment variables or a secrets manager.
-
 ## Validation and Error Handling
 
 Validation is applied to request DTOs using Jakarta Validation.
