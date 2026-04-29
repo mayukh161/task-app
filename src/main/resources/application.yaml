@@ -22,5 +22,5 @@ spring:
 
 app:
   jwt:
-    secret: your-256-bit-secret-key-change-this-in-production-make-it-long
+    secret: ${JWT_SECRET}
     expiration-ms: 86400000
